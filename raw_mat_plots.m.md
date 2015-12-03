@@ -1,0 +1,1 @@
+The raw_mat_plots.m function plots the "raw.mat" files that is created after the "readLogFile_raw.m" is called upon.
